@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Satya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" aria-label="Satya home">
+        <span class="logo-mark">S</span>
+        <span>Satya</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="cv.html">CV</a>
+        <a class="active" aria-current="page" href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Projects</p>
+          <h1>Cloud and DevOps Work</h1>
+          <p>Selected projects that show cloud deployment, automation, secure storage, and practical system design.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Smart Attendance System</h3>
+            <p><strong>Technologies:</strong> AWS EC2, S3, IAM, AI/ML, Python</p>
+            <p>
+              A cloud-based smart attendance system that uses AI-enabled CCTV footage
+              to detect and mark attendance. Attendance data is securely stored and
+              managed with AWS cloud services.
+            </p>
+            <ul>
+              <li>AI-based face detection workflow</li>
+              <li>Secure cloud storage on AWS</li>
+              <li>Automated attendance reports</li>
+              <li>Scalable cloud architecture</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <h3>Public Transit Planner Chatbot</h3>
+            <p><strong>Technologies:</strong> AWS, Python, chatbot framework, REST APIs</p>
+            <p>
+              A cloud-hosted chatbot that helps users plan public transport routes.
+              It provides route suggestions, timing details, and fare estimates using
+              route data APIs.
+            </p>
+            <ul>
+              <li>Cloud-deployed chatbot backend</li>
+              <li>Real-time route planning flow</li>
+              <li>User-friendly conversational interface</li>
+              <li>Scalable backend architecture</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Satya. Cloud, DevOps, AWS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

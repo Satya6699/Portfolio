@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Satya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" aria-label="Satya home">
+        <span class="logo-mark">S</span>
+        <span>Satya</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" aria-current="page" href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h1>Let's connect</h1>
+          <p>Send a message about cloud internships, DevOps work, collaborations, or project ideas.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <h2>Reach me directly</h2>
+            <p class="muted">I am open to internship opportunities, entry-level cloud roles, and practical cloud or automation projects.</p>
+
+            <div class="contact-methods">
+              <a class="contact-method" href="mailto:satyapantham6699@gmail.com">
+                <span>Email</span>
+                <strong>satyapantham6699@gmail.com</strong>
+              </a>
+              <a class="contact-method" href="https://github.com/satya-cloud" target="_blank" rel="noreferrer">
+                <span>GitHub</span>
+                <strong>github.com/satya-cloud</strong>
+              </a>
+              <a class="contact-method" href="https://www.linkedin.com/in/satyanarayana6699/" target="_blank" rel="noreferrer">
+                <span>LinkedIn</span>
+                <strong>linkedin.com/in/satyanarayana6699</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell me what you would like to build..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Satya. Cloud, DevOps, AWS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+/* =========================
+   PROJECTS PAGE STYLES
+   ========================= */
+
+.projects {
+  padding: 4rem 0;
+  background: radial-gradient(circle at top, rgba(37, 99, 235, 0.15), #050816);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.section-header p {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   PROJECTS GRID
+   ========================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+/* =========================
+   PROJECT CARD
+   ========================= */
+
+.project-card {
+  background: #020617;
+  border-radius: 1.2rem;
+  padding: 2rem;
+  border: 1px solid rgba(71, 85, 105, 0.7);
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.8);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 55px rgba(59, 130, 246, 0.45);
+}
+
+/* Title */
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+  color: #e5e7eb;
+}
+
+/* Paragraphs */
+.project-card p {
+  font-size: 0.95rem;
+  color: #d1d5db;
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Technology text */
+.project-card strong {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* =========================
+   FEATURES LIST
+   ========================= */
+
+.project-card ul {
+  list-style: none;
+  margin-top: 0.8rem;
+  padding-left: 0;
+}
+
+.project-card ul li {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+  margin-bottom: 0.45rem;
+  position: relative;
+  padding-left: 1.4rem;
+}
+
+/* Custom bullet */
+.project-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #60a5fa;
+  font-size: 0.85rem;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 3rem 0;
+  }
+
+  .section-header h2 {
+    font-size: 1.9rem;
+  }
+
+  .project-card {
+    padding: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .project-card {
+    padding: 1.5rem;
+  }
+}

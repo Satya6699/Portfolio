@@ -1,0 +1,119 @@
+/* =========================
+   ABOUT PAGE STYLES
+   ========================= */
+
+.about {
+  padding: 4rem 0;
+  background: radial-gradient(circle at top, rgba(37, 99, 235, 0.15), #050816);
+}
+
+/* Section header */
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.section-header p {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   ABOUT GRID
+   ========================= */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.4fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+/* =========================
+   ABOUT TEXT
+   ========================= */
+
+.about-text p {
+  font-size: 0.96rem;
+  color: #d1d5db;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.about-text strong {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* =========================
+   ABOUT DETAILS CARD
+   ========================= */
+
+.about-details {
+  background: #020617;
+  padding: 2rem;
+  border-radius: 1.2rem;
+  border: 1px solid rgba(71, 85, 105, 0.7);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.8);
+}
+
+.about-details ul {
+  list-style: none;
+}
+
+.about-details li {
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  margin-bottom: 0.8rem;
+}
+
+.about-details span {
+  color: #9ca3af;
+  font-weight: 500;
+  margin-right: 0.3rem;
+}
+
+/* =========================
+   FOOTER (ABOUT PAGE)
+   ========================= */
+
+.footer {
+  padding: 1.5rem 0 2rem;
+  background: #020617;
+  border-top: 1px solid rgba(71, 85, 105, 0.6);
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-details {
+    margin-top: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .about {
+    padding: 3rem 0;
+  }
+}

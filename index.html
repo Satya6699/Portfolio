@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satya | Cloud & DevOps Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" aria-label="Satyanarayana  home">
+        <span class="logo-mark">S</span>
+        <span>Satya</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="active" aria-current="page" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello, I am</p>
+          <h1 class="hero-name">Pantham Veera Venkata<br>Satyanarayana Murthy</h1>
+          <h2 class="hero-role">Aspiring Cloud & DevOps Engineer focused on AWS automation</h2>
+          <p class="hero-tagline">
+            I build secure, scalable cloud solutions with AWS, Docker, and CI/CD.
+            I enjoy solving deployment challenges and automating infrastructure for real-world workflows.
+          </p>
+
+          <div class="hero-highlights" aria-label="Highlights">
+            <span>Cloud intern-ready</span>
+            <span>AWS: EC2, S3, IAM, VPC</span>
+            <span>DevOps: Docker, GitHub Actions</span>
+          </div>
+
+          <div class="hero-stats" aria-label="Quick facts">
+            <div>
+              <strong>4+</strong>
+              <span>AWS services</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>Cloud projects</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Learning mindset</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn primary-btn">View Projects</a>
+            <a href="contact.html" class="btn secondary-btn">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-image" aria-label="Profile">
+          <img src="profile.jpg" alt="Satya profile photo" class="profile-photo" />
+          <p class="hero-image-caption">Open to cloud internships and freelance projects</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Toolbox</p>
+          <h2>Key Skills</h2>
+          <p>Core technologies and cloud tools I use to build reliable systems.</p>
+        </div>
+        <div class="skill-grid">
+          <span class="skill-pill">AWS</span>
+          <span class="skill-pill">Docker</span>
+          <span class="skill-pill">Linux</span>
+          <span class="skill-pill">Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Selected work</p>
+          <h2>Featured Projects</h2>
+          <p>Projects that highlight cloud automation, infrastructure, and deployment thinking.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Automated AWS Deployment</h3>
+            <p>Designed an AWS landing zone with EC2, S3, IAM, and VPC to deploy secure applications.</p>
+            <div class="tech-list">
+              <span>AWS</span>
+              <span>EC2</span>
+              <span>S3</span>
+              <span>VPC</span>
+            </div>
+            <a href="projects.html" class="project-link">See project details</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Docker CI/CD Pipeline</h3>
+            <p>Built a Docker-based CI/CD workflow for automated builds, tests, and deployment.</p>
+            <div class="tech-list">
+              <span>Docker</span>
+              <span>GitHub Actions</span>
+              <span>Automation</span>
+            </div>
+            <a href="projects.html" class="project-link">See project details</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Secure Cloud Architecture</h3>
+            <p>Created a secure cloud architecture prototype with IAM roles, monitoring, and backups.</p>
+            <div class="tech-list">
+              <span>IAM</span>
+              <span>Security</span>
+              <span>Backup</span>
+            </div>
+            <a href="projects.html" class="project-link">See project details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-card">
+        <div>
+          <h2>Let's build something together</h2>
+          <p>Whether it is cloud infrastructure, DevOps automation, or a learning opportunity, I am open to connect and collaborate.</p>
+        </div>
+        <a href="contact.html" class="btn primary-btn">Get In Touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Satya. Cloud, DevOps, AWS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

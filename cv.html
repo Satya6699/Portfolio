@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV | Satya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" aria-label="Satya home">
+        <span class="logo-mark">S</span>
+        <span>Satya</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a class="active" aria-current="page" href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section cv-page">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Resume</p>
+          <h1>Curriculum Vitae</h1>
+          <p>View the CV below or download a PDF copy for offline review.</p>
+        </div>
+
+        <div class="cv-actions">
+          <a href="Satya CV.pdf" download class="btn primary-btn">Download CV</a>
+          <a href="Satya CV.pdf" class="btn secondary-btn" target="_blank" rel="noreferrer">Open PDF</a>
+        </div>
+
+        <div class="cv-frame">
+          <iframe src="Satya CV.pdf" title="Satya CV PDF"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Satya. Cloud, DevOps, AWS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

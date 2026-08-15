@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Satya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" aria-label="Satya home">
+        <span class="logo-mark">S</span>
+        <span>Satya</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" aria-current="page" href="skills.html">Skills</a>
+        <a href="cv.html">CV</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section skills-page">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Capabilities</p>
+          <h1>Cloud & DevOps Skills</h1>
+          <p>Technologies and foundations I use to design, deploy, and operate cloud-based systems.</p>
+        </div>
+
+        <div class="skills-category">
+          <h3>Cloud Platforms</h3>
+          <div class="skills-grid">
+            <div class="skill-card">AWS EC2</div>
+            <div class="skill-card">AWS S3</div>
+            <div class="skill-card">AWS IAM</div>
+            <div class="skill-card">AWS VPC</div>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <h3>DevOps & Containers</h3>
+          <div class="skills-grid">
+            <div class="skill-card">Docker</div>
+            <div class="skill-card">Kubernetes Basics</div>
+            <div class="skill-card">Git & GitHub</div>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <h3>OS & Networking</h3>
+          <div class="skills-grid">
+            <div class="skill-card">Linux</div>
+            <div class="skill-card">Networking Fundamentals</div>
+            <div class="skill-card">Security Fundamentals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Satya. Cloud, DevOps, AWS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
